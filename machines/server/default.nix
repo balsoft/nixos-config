@@ -7,11 +7,10 @@
       inputs.self.nixosRoles.base
       helix
       direnv
-      kitty
+      zellij
     ];
   home-manager.users.balsoft = {
     home.uid = lib.mkForce 1024;
-
   };
   home-manager.backupFileExtension = ".hm-bkp";
 

@@ -36,7 +36,7 @@
       url = "github:metalelf0/base16-black-metal-scheme";
       flake = false;
     };
-    home-manager.url = "github:rycee/home-manager";
+    home-manager.url = "github:nix-community/home-manager";
     materia-theme = {
       url = "github:nana-4/materia-theme";
       flake = false;

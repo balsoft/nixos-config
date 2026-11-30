@@ -103,11 +103,6 @@ rec {
   #   meta.platforms = [ "x86_64-linux" ];
   # };
 
-  nil = prev.nil.overrideAttrs (_: {
-    doCheck = false;
-    doInstallCheck = false;
-  });
-
   mako = prev.mako.overrideAttrs (_: {
     postInstall = "sed 's|Exec=.*|Exec=/run/current-system/sw/bin/systemctl --user start mako|' -i $out/share/dbus-1/services/fr.emersion.mako.service";
   });
