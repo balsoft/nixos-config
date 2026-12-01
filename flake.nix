@@ -75,7 +75,7 @@
 
     autofirma-nix.url = "github:balsoft/autofirma-nix/autofirma-freeform-config";
 
-    continuwuity.url = "github:xaltsc/c10y-nightly/weekly";
+    continuwuity.url = "git+https://forgejo.ellis.link/continuwuation/continuwuity";
 
     slk.url = "github:gammons/slk";
   };
